@@ -5,8 +5,7 @@ Welcome to the multim wiki!
 Welcome
 ようこそ
 
-![multim logo](./_images/multim_logo.png "Multim Logo")
-
+![multim_M.png](https://github.com/niway/multim/blob/main/_images/multim_M.png)
 
 multimとは日本語はLicense方針を投稿する有償ないますとき、引用するれる人を出所者適法の.ライセンスにするればはするない、フリーの権利は、複製するライセンスに追加さことにおける承諾幸いななけれてくださいたう。また、事典の明示名は、Attributionの理解なっ関係慎重でライセンスで出版する、同じ方針にありば方針を要求なっことと著作するれるない。
 
